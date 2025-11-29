@@ -1,0 +1,59 @@
+# python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.pth
+
+# Virtualenvs
+venv/
+.env/
+.venv/
+*env*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+*.log
+
+# IDE files
+.idea/
+.vscode/
+snap/
+
+# Date / artifacts
+data/
+datasets/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# System files
+.DS_Store
+
+# IDE
+.pycharm_helpers/
+.idea/
+.snap/
+
+# Shell / usr dotfiles that happened to land here
+.bashrc
+.bash_history
+.cache/
+.cloud-locale-test.skip
+.profile
+.ssh_authorized_keys
+.viminfo
+.wget-hsys
+
+# --- Ignore ALL dotfiles in this directory
+.*
+# ...except this file itself
+!.gitignore
+
+
